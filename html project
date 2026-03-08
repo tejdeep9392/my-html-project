@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>My Personal Website</title>
+
+<style>
+
+body{
+font-family: Arial, sans-serif;
+margin:0;
+background:#f2f2f2;
+}
+
+header{
+background:#333;
+color:white;
+padding:20px;
+text-align:center;
+}
+
+nav{
+background:#555;
+padding:10px;
+text-align:center;
+}
+
+nav a{
+color:white;
+margin:10px;
+text-decoration:none;
+font-size:18px;
+}
+
+nav a:hover{
+color:yellow;
+}
+
+section{
+padding:30px;
+}
+
+.container{
+width:80%;
+margin:auto;
+}
+
+.card{
+background:white;
+padding:20px;
+margin:20px 0;
+border-radius:8px;
+box-shadow:0 0 10px gray;
+}
+
+table{
+width:100%;
+border-collapse:collapse;
+}
+
+table,th,td{
+border:1px solid black;
+}
+
+th,td{
+padding:10px;
+text-align:center;
+}
+
+footer{
+background:#333;
+color:white;
+text-align:center;
+padding:20px;
+}
+
+input, textarea{
+width:100%;
+padding:10px;
+margin-top:10px;
+}
+
+button{
+margin-top:10px;
+padding:10px 20px;
+background:green;
+color:white;
+border:none;
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+<h1>tejdeep Portfolio</h1>
+<p>Web Developer | DevOps Learner</p>
+</header>
+
+<nav>
+<a href="#">Home</a>
+<a href="#about">About</a>
+<a href="#skills">Skills</a>
+<a href="#projects">Projects</a>
+<a href="#contact">Contact</a>
+</nav>
+
+<section id="about">
+<div class="container">
+<div class="card">
+
+<h2>About Me</h2>
+
+<p>
+Hello! My name is tejdeep. I am an SCE graduate learning web development and DevOps tools.
+I enjoy working with HTML, Linux, Kubernetes, Jenkins and cloud technologies.
+This page is a simple example of a portfolio website built using HTML and CSS.
+</p>
+
+<p>
+My goal is to become a skilled developer who can build scalable applications and
+automate deployment pipelines using modern DevOps practices.
+</p>
+
+<img src="https://via.placeholder.com/600x300" alt="sample image">
+
+</div>
+</div>
+</section>
+
+
+<section id="skills">
+<div class="container">
+<div class="card">
+
+<h2>My Skills</h2>
+
+<ul>
+<li>HTML</li>
+<li>CSS</li>
+<li>Linux</li>
+<li>Git and GitHub</li>
+<li>Kubernetes</li>
+<li>Jenkins</li>
+<li>Docker</li>
+<li>Cloud Computing</li>
+</ul>
+
+</div>
+</div>
+</section>
+
+
+<section id="projects">
+<div class="container">
+<div class="card">
+
+<h2>My Projects</h2>
+
+<table>
+
+<tr>
+<th>Project Name</th>
+<th>Technology</th>
+<th>Year</th>
+</tr>
+
+<tr>
+<td>Road Damage Detection</td>
+<td>Deep Learning</td>
+<td>2024</td>
+</tr>
+
+<tr>
+<td>Smart Safety Helmet</td>
+<td>IoT</td>
+<td>2023</td>
+</tr>
+
+<tr>
+<td>Portfolio Website</td>
+<td>HTML & CSS</td>
+<td>2026</td>
+</tr>
+
+</table>
+
+</div>
+</div>
+</section>
+
+
+<section id="contact">
+<div class="container">
+<div class="card">
+
+<h2>Contact Me</h2>
+
+<form>
+
+<label>Name</label>
+<input type="text" placeholder="Enter your name">
+
+<label>Email</label>
+<input type="email" placeholder="Enter your email">
+
+<label>Message</label>
+<textarea rows="5" placeholder="Write your message"></textarea>
+
+<button type="submit">Send Message</button>
+
+</form>
+
+</div>
+</div>
+</section>
+
+<footer>
+<p>© 2026 tejdeep | All Rights Reserved</p>
+</footer>
+
+</body>
+</html>
